@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "thecaseforrunning.com"
+        }
+      ],
+      "destination": "https://www.thecaseforrunning.com/:path",
+      "permanent": true
+    }
+  ]
+}
